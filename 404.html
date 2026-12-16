@@ -1,1 +1,52 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found · XOXCube</title><link rel="stylesheet" href="/style.css"></head><body><main><section><h2>Page not found</h2><p><a href="/">XOXCube home</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy policy</a></p></section></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XOXCube</title>
+<link rel="icon" href="/icon.png">
+<meta property="og:title" content="Can you beat me in XOXCube?">
+<meta property="og:description" content="Tic-tac-toe on a twisting cube. Open the challenge to play me live.">
+<meta property="og:image" content="https://xoxcube.com/img/phone-candy-02-pop.jpg">
+<style>
+@font-face{font-family:Baloo;src:url(/fonts/BalooBhaijaan2-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:Baloo;src:url(/fonts/BalooBhaijaan2-SemiBold.ttf);font-weight:600}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Baloo,-apple-system,system-ui,sans-serif;background:linear-gradient(160deg,#ff8fb8,#b76cf0 55%,#7a5cf5);color:#fff;text-align:center}
+main{max-width:520px;margin:0 auto;padding:48px 22px}
+img.icon{width:96px;border-radius:22px;margin:0 auto 14px;display:block;box-shadow:0 12px 30px rgba(80,20,120,.35)}
+h1{font-size:2.4rem;line-height:1.05;margin:0 0 10px}h1 span{color:#fff27a}
+p{font-size:1.15rem;margin:8px 0}
+.code{display:inline-block;background:#fff;color:#4a2470;border-radius:18px;padding:10px 22px;font-size:2.4rem;font-weight:800;letter-spacing:6px;margin:16px 0}
+.btn{display:block;margin:12px auto;max-width:320px;padding:14px 18px;border-radius:16px;font-weight:800;font-size:1.2rem;text-decoration:none}
+.open{background:#fff27a;color:#4a2470}.store{background:#000;color:#fff}
+.steps{background:rgba(255,255,255,.16);border-radius:18px;padding:14px 18px;text-align:left;font-size:1rem;margin-top:22px}
+.steps li{margin:4px 0}a{color:#fff}footer{margin-top:28px;font-size:.9rem;opacity:.9}footer a{margin:0 6px}
+</style>
+</head>
+<body>
+<main id="m">
+  <img class="icon" src="/img/icon-512.png" alt="XOXCube app icon">
+  <h1>Page not found</h1>
+  <p><a href="/">Go to the XOXCube home page</a></p>
+</main>
+<script>
+(function () {
+  var m = location.pathname.match(/^\/c\/([A-Za-z0-9]{6})\/?$/);
+  if (!m) return;
+  var code = m[1].toUpperCase();
+  document.title = "XOXCube challenge " + code;
+  document.getElementById("m").innerHTML =
+    '<img class="icon" src="/img/icon-512.png" alt="XOXCube app icon">' +
+    '<h1>You\'ve been <span>challenged!</span></h1>' +
+    '<p>Your friend wants to play XOXCube with you, live.</p>' +
+    '<div class="code">' + code + '</div>' +
+    '<a class="btn open" href="xoxcube://c/' + code + '">Open in XOXCube</a>' +
+    '<a class="btn store" href="https://apps.apple.com/app/id6847280562">Get XOXCube on the App Store</a>' +
+    '<ol class="steps"><li>Install XOXCube and sign in to Game Center.</li>' +
+    '<li>Open this link again, or tap <b>Play a friend</b> and type the code <b>' + code + '</b>.</li>' +
+    '<li>Your friend needs to keep the challenge open.</li></ol>' +
+    '<footer><a href="/">XOXCube</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></footer>';
+})();
+</script>
+</body>
+</html>

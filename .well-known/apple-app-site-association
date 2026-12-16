@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["R5X9ZM74XC.com.eryigit.xoxcube"],
+        "components": [{ "/": "/c/*", "comment": "Challenge links" }]
+      }
+    ]
+  }
+}
